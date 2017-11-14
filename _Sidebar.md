@@ -1,6 +1,6 @@
 ## Getting Started
 ### Tutorials
-* [Basic Tutorial](https://github.com/ubisoftinc/Sharpmake/wiki/Basic-Tutorial)
+* [Basic Tutorial](Basic-Tutorial)
   * [Simple Library Tutorial](https://github.com/ubisoftinc/Sharpmake/wiki/Simple-Library-Tutorial)
 * [Custom Fragments and Targets Tutorial](https://github.com/ubisoftinc/Sharpmake/wiki/Custom-Targets)
 * [.NET Projects Tutorial](https://github.com/ubisoftinc/Sharpmake/wiki/.NET-Projects-Tutorial)
