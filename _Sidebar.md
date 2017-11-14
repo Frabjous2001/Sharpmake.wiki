@@ -1,5 +1,5 @@
 ## Getting Started
-[Home](Home)
+* [Home](Home)
 ### Tutorials
 * [Basic Tutorial](Basic-Tutorial)
   * [Simple Library Tutorial](Simple-Library-Tutorial)
